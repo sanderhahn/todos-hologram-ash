@@ -39,6 +39,7 @@ defmodule Todos.MixProject do
       # {:ash_postgres, "~> 2.0"},
       {:ash_phoenix, "~> 2.0"},
       {:ash, "~> 3.0"},
+      {:ash_jason, "~> 2.0"},
       {:igniter, "~> 0.6", only: [:dev, :test]},
       {:phoenix, "~> 1.7.21"},
       # {:phoenix_ecto, "~> 4.5"},
@@ -66,7 +67,7 @@ defmodule Todos.MixProject do
       {:jason, "~> 1.2"},
       {:dns_cluster, "~> 0.1.1"},
       {:bandit, "~> 1.5"},
-      {:hologram, "~> 0.5.0"}
+      {:hologram, git: "https://github.com/bartblast/hologram.git", branch: "dev"}
     ]
   end
 
